@@ -1,0 +1,28 @@
+# Medya
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.psd
+
+# Python
+__pycache__/
+*.pyc
+
+# Editör ve istemci yerel durumu
+.obsidian/workspace*.json
+.claude/settings.local.json
+.iskelet.json
+
+# Kişisel günlük kayıtları yerelde kalır (yalnız .gitkeep izlenir)
+daily/*
+!daily/.gitkeep
+
+# İstersen: aynalanan skill klasörleri üretilmiş çıktıdır
+# .claude/skills/
+# .agents/skills/
+# .kiro/skills/
+
+# Public repoya koymak istemediklerin için kişisel hafızayı da ekle
+# Hafıza/Core.md

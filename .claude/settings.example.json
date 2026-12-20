@@ -1,0 +1,7 @@
+{
+  "_aciklama": "Örnek dosya; Claude Code bunu okumaz. Kullanmak için settings.json olarak kopyala. Hook ve izinleri kendi ihtiyacına göre ekle; kişisel yolları ve gizli bilgileri public repoya koyma.",
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}
